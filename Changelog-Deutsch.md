@@ -2,10 +2,20 @@
 
 [English](Changelog-English) · [Dokumentation](Home)
 
+## 0.2.0
+
+**Neu:** Gemeinsamer Bericht zum Website-Zustand mit berechtigungsabhängigen Hostdetails und kopierbarer lokaler Diagnose.
+
+**Neu:** Feste Website-Einstellungsintegration für Lesen, reine Vorschau und bestätigte Änderungen.
+
+**Verbessert:** Der Hostübersetzungsexport enthält deutsche PHP-Kataloge und gemeinsame Diagnosebeschriftungen.
+
+**Verbessert:** Native Leseanfragen ohne Eingabefelder erhalten den passenden Standardwert für ein leeres Objekt.
+
 ## 0.1.0
 
 **Neu:** Gemeinsame native Ability-Registrierung und Autorisierung für Lesen, reine Vorschauen und getrennt bestätigte Änderungen. Hostgebundene Übersetzungen und Integrationsbeispiele.
 
 **Verbessert:** Die lokale Diagnose unterscheidet vorgesehene und registrierte REST-/MCP-Sichtbarkeit, einschließlich WPVibe-Sichtbarkeit und Registrierungskonflikten.
 
-Die Quellversion bezeichnet den Komponentenstand im Repository. [Release 0.1.0](https://github.com/deckerweb/deckerweb-abilities/releases/tag/v0.1.0) enthält Runtime und Entwicklerkit. Die aktuelle produktive Abnahme gilt ausschließlich für den freigegebenen rein lesenden Hostvertrag; dokumentierte Schreibverfahren benötigen eine konkrete Host-Abnahme.
+Die Quellversion bezeichnet den Komponentenstand im Repository. [Release 0.2.0](https://github.com/deckerweb/deckerweb-abilities/releases/tag/v0.2.0) enthält Runtime und Entwicklerkit. Die aktuelle produktive Abnahme gilt ausschließlich für den freigegebenen rein lesenden Hostvertrag; dokumentierte Schreibverfahren benötigen eine konkrete Host-Abnahme.
